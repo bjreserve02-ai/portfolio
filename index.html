@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Burhoniddin Jalolov – Web &amp; Mobile App Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Burhoniddin Jalolov, Web and Mobile App Developer & Business Automation Specialist. Building smart apps, SaaS platforms, Telegram bots, and n8n workflows."
+    />
+    <meta
+      name="keywords"
+      content="Burhoniddin Jalolov, Web Developer, Mobile App Developer, Flutter, SaaS, Telegram Mini Apps, n8n Automation, POS CRM Configuration, AI Video Production"
+    />
+    <meta name="author" content="Burhoniddin Jalolov" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Burhoniddin Jalolov" />
+    <meta property="og:title" content="Burhoniddin Jalolov – Web &amp; Mobile App Developer" />
+    <meta
+      property="og:description"
+      content="Building Smart Apps and Automating Businesses. Explore web, mobile, SaaS, Telegram, n8n automation, and AI solutions by Burhoniddin Jalolov."
+    />
+    <meta property="og:image" content="/assets/portrait_macbook_cutout.png" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Burhoniddin Jalolov – Web &amp; Mobile App Developer" />
+    <meta
+      name="twitter:description"
+      content="Building Smart Apps and Automating Businesses. 3+ years delivering web, mobile, SaaS, and business automation systems."
+    />
+    <meta name="twitter:image" content="/assets/portrait_macbook_cutout.png" />
+
+    <!-- Typography: Outfit (Architectural Display) + Plus Jakarta Sans (Body) + JetBrains Mono (Indices) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Burhoniddin Jalolov",
+        "jobTitle": "Web and Mobile App Developer",
+        "description": "IT Specialist, Frontend Developer, Mobile App Developer, and Business Automation Specialist with 3+ years of experience.",
+        "knowsAbout": [
+          "Frontend Development",
+          "Website Development",
+          "Mobile App Development",
+          "SaaS Development",
+          "Telegram Bots and Mini Apps",
+          "Business Process Automation",
+          "n8n Workflow Automation",
+          "POS and CRM Configuration",
+          "AI Video and Advertising Production"
+        ]
+      }
+    </script>
+
+    <!-- Default to dark editorial aesthetic unless user explicitly saved light -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('bj-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-[#0F172A] antialiased selection:bg-[#2563EB]/20 selection:text-[#1D4ED8] dark:bg-[#04070E] dark:text-[#F1F5F9] dark:selection:bg-[#3B82F6]/30 dark:selection:text-[#93C5FD]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
